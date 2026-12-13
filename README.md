@@ -8,6 +8,7 @@ independent review, usage accounting, and gated Markdown export.
 - **Frontend:** React 18, TypeScript, Mantine 7, Vite, react-markdown
 - **Providers:** Ollama, OpenRouter, Anthropic, OpenAI, Google Gemini
 - **Safety:** deterministic policy first, optional model classifier for `REVIEW` only
+- **Feature inventory:** [FEATURES.md](FEATURES.md)
 
 ---
 
@@ -218,6 +219,36 @@ unavailable executions separately.
 API keys are encrypted with Fernet. A key is derived from `SECRET_KEY` or generated at
 `backend/.secrets/fernet.key`. The API returns only `has_api_key`; it never returns the secret.
 Provider and task-assignment responses are checked by tests to contain no key material.
+
+---
+
+## Screenshots
+
+Screenshots of the running app are stored in [`images/`](images).
+
+### Authoring workflow
+
+|  |  |
+| :---: | :---: |
+| **Projects dashboard**<br><img src="images/1.png" alt="Projects dashboard with aggregate stats and project cards" width="480"> | **Create a new project**<br><img src="images/2.png" alt="Create a new project modal with the structured project brief" width="480"> |
+| **Add an article to the series**<br><img src="images/3.png" alt="Add an article to series modal with topic and brief" width="480"> | **Series overview and pipeline**<br><img src="images/4.png" alt="Series overview tab with project brief and pipeline stats" width="480"> |
+| **Prompt: Markdown editor**<br><img src="images/5.png" alt="Prompt tab markdown editor with version history and conflict analysis" width="480"> | **Prompt: rendered preview**<br><img src="images/6.png" alt="Prompt tab rendered preview with approve and history actions" width="480"> |
+| **Research sources and synthesis**<br><img src="images/7.png" alt="Research tab with sources, synthesis instructions, and stored brief" width="480"> | **Article preview**<br><img src="images/8.png" alt="Article tab preview with rendered Markdown and SEO metadata" width="480"> |
+| **Article outline**<br><img src="images/9.png" alt="Article tab outline view with section headings" width="480"> | **Article versions**<br><img src="images/10.png" alt="Article tab version history with sources, word counts, and restore" width="480"> |
+
+### Review, usage, and safety
+
+|  |  |
+| :---: | :---: |
+| **Independent review and findings**<br><img src="images/11%20.png" alt="Review tab with focus-area scores, strengths, missing topics, and findings triage" width="480"> | **Token usage by article, project, and all projects**<br><img src="images/12.png" alt="Usage tab with three-scope token totals, breakdowns, and executions" width="480"> |
+| **Safety events and export readiness**<br><img src="images/13.png" alt="Safety tab with export readiness, policy check, and safety event log" width="480"> | **Global usage and cost**<br><img src="images/14%20.png" alt="Global usage and cost page with date filters and breakdowns by task, provider, model, project, and article" width="480"> |
+
+### Providers, models, and safety evaluations
+
+|  |  |
+| :---: | :---: |
+| **Task → model routing**<br><img src="images/15.png" alt="Providers and model routing with one assignment per task and model cost table" width="480"> | **Discovered models (free and premium)**<br><img src="images/16.png" alt="Discovered models table with context window and input/output cost per 1M tokens" width="480"> |
+| **Add a provider**<br><img src="images/17.png" alt="Add provider modal with provider kind and base URL" width="480"> | **Safety policy and evaluations**<br><img src="images/18.png" alt="Safety policy and evaluations page with release gates, run history, and curated cases" width="480"> |
 
 ---
 
