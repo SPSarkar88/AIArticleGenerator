@@ -49,6 +49,9 @@ coverage.xml
 *.py.cover
 *.lcov
 .hypothesis/
+*.py[cod]
+.venv/
+venv/
 .pytest_cache/
 cover/
 
@@ -148,8 +151,17 @@ activemq-data/
 
 # SageMath parsed files
 *.sage.py
+.coverage
+htmlcov/
+*.egg-info/
 
 # Environments
+# Local data and secrets
+*.db
+*.sqlite
+*.sqlite3
+data/
+.secrets/
 .env
 .envrc
 .venv
@@ -221,3 +233,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+.env.local
+backend/.env
+
+# Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Playwright
+frontend/test-results/
+frontend/playwright-report/
